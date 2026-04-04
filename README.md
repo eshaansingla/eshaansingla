@@ -1,6 +1,4 @@
 # 💫 About Me:
-🔭 I’m currently working on learning TS and React<br>👯 I’m looking to collaborate on any project<br>💬 Ask me about DSA or ML
-
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/eshaansingla) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:eshaansingla2807@gmail.com) 
