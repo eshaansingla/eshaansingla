@@ -42,8 +42,6 @@
 
 <img src="cards/activity.svg" width="100%" alt="Contribution graph">
 
-<p align="right"><sub>Cards refresh every hour.</sub></p>
-
 ### 🧰 Tools
 
 <p align="center">
