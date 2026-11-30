@@ -32,32 +32,17 @@
 - 🎓 **CGPA 9.00**
 - 💻 **650+ problems** on LeetCode, **Pupil** on Codeforces
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=eshaansingla&theme=flat&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies">
-</p>
+<img src="cards/trophies.svg" width="100%" alt="Trophies">
 
 ### 📊 Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=eshaansingla&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=c2410c&icon_color=c2410c&text_color=8b8b8b" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eshaansingla&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=c2410c&text_color=8b8b8b" alt="Top languages">
-</p>
+<img src="cards/github.svg" width="100%" alt="GitHub stats">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=eshaansingla&hide_border=true&background=00000000&ring=c2410c&fire=c2410c&currStreakLabel=c2410c&sideLabels=8b8b8b&currStreakNum=8b8b8b&sideNums=8b8b8b&dates=8b8b8b&stroke=8b8b8b44" alt="GitHub streak">
-</p>
+<a href="https://leetcode.com/u/eshaansingla/"><img src="cards/cp.svg" width="100%" alt="LeetCode and Codeforces stats"></a>
 
-<p align="center">
-  <a href="https://leetcode.com/u/eshaansingla/"><img src="https://leetcard.jacoblin.cool/eshaansingla?theme=dark&font=JetBrains%20Mono&ext=contest&border=0&radius=10" alt="LeetCode stats"></a>
-</p>
+<img src="cards/activity.svg" width="100%" alt="Contribution graph">
 
-<p align="center">
-  <a href="https://codeforces.com/profile/EshaanSingla"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=EshaanSingla&theme=dark&disable_animations=false" alt="Codeforces stats"></a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eshaansingla&bg_color=00000000&color=8b8b8b&line=c2410c&point=c2410c&area=true&area_color=c2410c&hide_border=true&title_color=c2410c" alt="Contribution graph">
-</p>
+<p align="right"><sub>Cards refresh every hour.</sub></p>
 
 ### 🧰 Tools
 
