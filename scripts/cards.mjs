@@ -52,7 +52,9 @@ async function github() {
   for (const y of years) { commits += b[`y${y}`].totalCommitContributions + b[`y${y}`].restrictedContributionsCount; contributions += b[`y${y}`].contributionCalendar.totalContributions }
 
   const langs = {}
+  // notebooks count their saved outputs as code, which swamps everything else, so they are left out
   for (const r of u.repositories.nodes) for (const e of r.languages.edges) {
+    if (e.node.name === 'Jupyter Notebook') continue
     const l = (langs[e.node.name] ||= { size: 0, color: e.node.color || '#888' })
     l.size += e.size
   }
