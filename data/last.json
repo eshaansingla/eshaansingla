@@ -6,9 +6,9 @@
   "issues": 2,
   "repos": 21,
   "stars": 4,
-  "commits": 15110,
-  "contributions": 15163,
-  "year": 5307,
+  "commits": 15122,
+  "contributions": 15175,
+  "year": 5319,
   "languages": [
    [
     "TypeScript",
@@ -22,7 +22,7 @@
    ],
    [
     "JavaScript",
-    392204,
+    403511,
     "#f1e05a"
    ],
    [
@@ -1508,7 +1508,7 @@
    ],
    [
     "2026-12-01",
-    39
+    51
    ]
   ]
  },
@@ -1516,16 +1516,16 @@
   "rating": 1541,
   "top": "34.7%",
   "contests": 1,
-  "solved": 693,
+  "solved": 704,
   "easy": 267,
-  "medium": 296,
-  "hard": 130,
+  "medium": 306,
+  "hard": 131,
   "updated": "2026-12-01",
   "totalEasy": 979,
   "totalMedium": 2154,
-  "totalHard": 995,
-  "acceptance": 75.9,
-  "ranking": 114883,
+  "totalHard": 996,
+  "acceptance": 76,
+  "ranking": 101472,
   "contestRank": 307093,
   "contestPool": 894294,
   "badge": null,
@@ -1545,7 +1545,7 @@
   "languages": [
    [
     "C++",
-    659
+    670
    ],
    [
     "Oracle",
@@ -1563,15 +1563,15 @@
   "tags": [
    [
     "Array",
-    347
+    355
    ],
    [
     "String",
-    151
+    152
    ],
    [
     "Hash Table",
-    137
+    140
    ],
    [
     "Math",
@@ -1579,11 +1579,11 @@
    ],
    [
     "Sorting",
-    100
+    102
    ],
    [
     "Dynamic Programming",
-    93
+    97
    ],
    [
     "Two Pointers",
@@ -1591,18 +1591,18 @@
    ],
    [
     "Tree",
-    68
+    70
    ]
   ],
   "beats": {
    "easy": 98.8,
-   "medium": 96.8,
+   "medium": 97,
    "hard": 98.3
   },
   "badges": 3,
   "streak": 9,
   "activeDays": 70,
-  "yearSubmissions": 631,
+  "yearSubmissions": 643,
   "yearActiveDays": 70
  },
  "cf": {
@@ -1610,7 +1610,7 @@
   "rank": "Pupil",
   "maxRating": 1322,
   "maxRank": "Pupil",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "contribution": 0,
   "friends": 0,
   "since": "2024-10",
@@ -1708,7 +1708,7 @@
    ],
    [
     "greedy",
-    17
+    18
    ],
    [
     "strings",
