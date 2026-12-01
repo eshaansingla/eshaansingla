@@ -1,10 +1,9 @@
 // Draws the profile README cards (GitHub, LeetCode + Codeforces, trophies, activity) as SVGs in cards/.
-// LeetCode and Codeforces numbers come from the stats file the website refreshes every hour; GitHub
-// numbers come straight from the GitHub API. Anything that fails keeps the last numbers in data/last.json.
+// LeetCode and Codeforces numbers come from data/stats.json, which fetch-stats.mjs refreshes just before this;
+// GitHub numbers come straight from the GitHub API. Anything that fails keeps the last numbers in data/last.json.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs'
 
 const USER = 'eshaansingla'
-const SITE_STATS = 'https://raw.githubusercontent.com/eshaansingla/eshaansingla.github.io/main/src/assets/stats.json'
 const ROOT = new URL('../', import.meta.url)
 const LAST = new URL('data/last.json', ROOT)
 mkdirSync(new URL('data/', ROOT), { recursive: true })
@@ -77,9 +76,8 @@ async function github() {
 const data = { ...last }
 try { data.gh = await github(); console.log('github: ok') } catch (e) { console.warn(`github: kept last (${e.message})`) }
 try {
-  const s = await getJSON(SITE_STATS)
+  const s = JSON.parse(readFileSync(new URL('data/stats.json', ROOT), 'utf8'))
   data.lc = s.leetcode; data.cf = s.codeforces
-  console.log('leetcode + codeforces: ok')
 } catch (e) { console.warn(`leetcode + codeforces: kept last (${e.message})`) }
 if (!data.gh || !data.lc || !data.cf) { console.error('missing data and nothing saved to fall back on'); process.exit(1) }
 writeFileSync(LAST, JSON.stringify(data, null, 1) + '\n')
