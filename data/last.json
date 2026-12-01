@@ -6,9 +6,9 @@
   "issues": 2,
   "repos": 22,
   "stars": 4,
-  "commits": 6911,
-  "contributions": 6965,
-  "year": 5268,
+  "commits": 15109,
+  "contributions": 15163,
+  "year": 5307,
   "languages": [
    [
     "TypeScript",
@@ -1505,6 +1505,10 @@
    [
     "2026-11-30",
     462
+   ],
+   [
+    "2026-12-01",
+    39
    ]
   ]
  },
@@ -1512,15 +1516,15 @@
   "rating": 1541,
   "top": "34.7%",
   "contests": 1,
-  "solved": 668,
+  "solved": 693,
   "easy": 267,
-  "medium": 286,
-  "hard": 115,
-  "updated": "2026-11-30",
+  "medium": 296,
+  "hard": 130,
+  "updated": "2026-12-01",
   "totalEasy": 979,
   "totalMedium": 2154,
   "totalHard": 995,
-  "acceptance": 75.7,
+  "acceptance": 75.9,
   "ranking": 114883,
   "contestRank": 307093,
   "contestPool": 894294,
@@ -1541,7 +1545,7 @@
   "languages": [
    [
     "C++",
-    634
+    659
    ],
    [
     "Oracle",
@@ -1559,47 +1563,47 @@
   "tags": [
    [
     "Array",
-    330
+    347
    ],
    [
     "String",
-    146
+    151
    ],
    [
     "Hash Table",
-    131
+    137
    ],
    [
     "Math",
-    125
+    132
    ],
    [
     "Sorting",
-    97
+    100
    ],
    [
     "Dynamic Programming",
-    87
+    93
    ],
    [
     "Two Pointers",
-    70
+    71
    ],
    [
     "Tree",
-    67
+    68
    ]
   ],
   "beats": {
    "easy": 98.8,
-   "medium": 96.6,
-   "hard": 97.8
+   "medium": 96.8,
+   "hard": 98.3
   },
   "badges": 3,
   "streak": 9,
-  "activeDays": 69,
-  "yearSubmissions": 605,
-  "yearActiveDays": 69
+  "activeDays": 70,
+  "yearSubmissions": 631,
+  "yearActiveDays": 70
  },
  "cf": {
   "rating": 1322,
