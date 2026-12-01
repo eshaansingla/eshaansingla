@@ -2,7 +2,8 @@ name: Refresh profile cards
 
 on:
   schedule:
-    - cron: '47 * * * *'
+    # GitHub often skips scheduled runs, so it tries three times an hour; it only commits when a number changed
+    - cron: '7,27,47 * * * *'
   workflow_dispatch:
   push:
     branches: [main]

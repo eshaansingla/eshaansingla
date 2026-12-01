@@ -50,6 +50,7 @@ async function github() {
   const b = (await gql(`query ($u: String!) { user(login: $u) { ${q} } }`, { u: USER })).user
   let commits = 0, contributions = 0
   for (const y of years) { commits += b[`y${y}`].totalCommitContributions + b[`y${y}`].restrictedContributionsCount; contributions += b[`y${y}`].contributionCalendar.totalContributions }
+  console.log('by year:', years.map((y) => `${y} commits ${b[`y${y}`].totalCommitContributions} private ${b[`y${y}`].restrictedContributionsCount} total ${b[`y${y}`].contributionCalendar.totalContributions}`).join('; '))
 
   const langs = {}
   // notebooks count their saved outputs as code, which swamps everything else, so they are left out
@@ -124,7 +125,7 @@ function streaks(days) {
 function githubCard(g) {
   const { best, current } = streaks(g.days)
   const items = [
-    ['contributions', fmt(g.contributions), 'all time'], ['commits', fmt(g.commits), 'all time'], ['pull requests', fmt(g.prs)],
+    ['contributions', fmt(g.contributions), 'all time'], ['active days', g.days.filter((d) => d[1] > 0).length, 'last year'], ['pull requests', fmt(g.prs)],
     ['this year', fmt(g.year)], ['current streak', current, 'days'], ['longest streak', best, 'days'],
     ['public repos', g.repos], ['stars earned', g.stars], ['followers', g.followers],
   ]
@@ -211,7 +212,8 @@ function trophiesCard(g, lc, cf) {
   const years = Math.max(0, (Date.now() - new Date(g.since)) / (365.25 * 864e5))
   const list = [
     ['Contributions', g.contributions, [1, 100, 500, 1000, 2500, 5000, 10000, 20000]],
-    ['Commits', g.commits, [1, 50, 200, 500, 1000, 2000, 4000, 8000]],
+    // private work only shows up as a total, so commits can't be counted fairly; active days can
+    ['Active days', g.days.filter((d) => d[1] > 0).length, [1, 30, 60, 120, 180, 240, 300, 350], `${g.days.filter((d) => d[1] > 0).length} of 365`],
     ['Repositories', g.repos, [1, 5, 10, 20, 30, 50, 80, 120]],
     ['Pull Requests', g.prs, [1, 5, 10, 25, 50, 100, 200, 500]],
     ['Experience', Math.floor(years * 10) / 10, [0.1, 0.5, 1, 2, 3, 5, 8, 10], `${Math.floor(years * 10) / 10} yrs`],
