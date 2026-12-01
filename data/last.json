@@ -4,9 +4,9 @@
   "followers": 4,
   "prs": 24,
   "issues": 2,
-  "repos": 22,
+  "repos": 21,
   "stars": 4,
-  "commits": 15109,
+  "commits": 15110,
   "contributions": 15163,
   "year": 5307,
   "languages": [
@@ -22,7 +22,7 @@
    ],
    [
     "JavaScript",
-    905466,
+    392204,
     "#f1e05a"
    ],
    [
@@ -32,12 +32,12 @@
    ],
    [
     "HTML",
-    220181,
+    215039,
     "#e34c26"
    ],
    [
     "CSS",
-    92606,
+    85279,
     "#663399"
    ]
   ],
