@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://eshaansingla.github.io"><img src="https://img.shields.io/badge/website-eshaansingla.github.io-c2410c?style=flat-square" alt="Website"></a>
+  <a href="https://eshaansingla.live"><img src="https://img.shields.io/badge/website-eshaansingla.live-c2410c?style=flat-square" alt="Website"></a>
   <a href="https://www.linkedin.com/in/eshaansingla"><img src="https://img.shields.io/badge/LinkedIn-eshaansingla-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://leetcode.com/u/eshaansingla/"><img src="https://img.shields.io/badge/LeetCode-eshaansingla-ffa116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a>
   <a href="https://codeforces.com/profile/EshaanSingla"><img src="https://img.shields.io/badge/Codeforces-EshaanSingla-1f8acb?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"></a>
