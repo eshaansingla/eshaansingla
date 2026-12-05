@@ -1622,15 +1622,15 @@
   "yearActiveDays": 74
  },
  "cf": {
-  "rating": 1322,
+  "rating": 1371,
   "rank": "Pupil",
-  "maxRating": 1322,
+  "maxRating": 1371,
   "maxRank": "Pupil",
   "updated": "2026-12-05",
   "contribution": 0,
   "friends": 0,
   "since": "2024-10",
-  "contests": 7,
+  "contests": 8,
   "bestRank": 1486,
   "bestGain": 445,
   "history": [
@@ -1682,6 +1682,13 @@
     "rank": 1486,
     "rating": 1322,
     "delta": 54
+   },
+   {
+    "name": "Codeforces Round 1139 (Div. 2)",
+    "date": "2026-12-05",
+    "rank": 1726,
+    "rating": 1371,
+    "delta": 49
    }
   ],
   "solved": 61,
@@ -1732,7 +1739,7 @@
    ],
    [
     "brute force",
-    12
+    13
    ],
    [
     "sortings",
