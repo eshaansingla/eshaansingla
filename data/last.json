@@ -1618,7 +1618,7 @@
   "badges": 3,
   "streak": 9,
   "activeDays": 74,
-  "yearSubmissions": 781,
+  "yearSubmissions": 785,
   "yearActiveDays": 74
  },
  "cf": {
@@ -1626,7 +1626,7 @@
   "rank": "Pupil",
   "maxRating": 1322,
   "maxRank": "Pupil",
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "contribution": 0,
   "friends": 0,
   "since": "2024-10",
@@ -1684,8 +1684,8 @@
     "delta": 54
    }
   ],
-  "solved": 58,
-  "submissions": 117,
+  "solved": 60,
+  "submissions": 119,
   "byRating": [
    [
     800,
@@ -1750,7 +1750,7 @@
   "languages": [
    [
     "C++",
-    58
+    60
    ]
   ]
  }
