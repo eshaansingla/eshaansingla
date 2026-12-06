@@ -6,9 +6,9 @@
   "issues": 2,
   "repos": 21,
   "stars": 4,
-  "commits": 15164,
-  "contributions": 15217,
-  "year": 5361,
+  "commits": 15166,
+  "contributions": 15219,
+  "year": 5363,
   "languages": [
    [
     "TypeScript",
@@ -1500,7 +1500,7 @@
    ],
    [
     "2026-12-06",
-    0
+    2
    ]
   ]
  },
@@ -1508,15 +1508,15 @@
   "rating": 1541,
   "top": "34.7%",
   "contests": 1,
-  "solved": 840,
+  "solved": 841,
   "easy": 293,
   "medium": 369,
-  "hard": 178,
+  "hard": 179,
   "updated": "2026-12-06",
   "totalEasy": 979,
   "totalMedium": 2160,
   "totalHard": 998,
-  "acceptance": 76.9,
+  "acceptance": 77,
   "ranking": 64477,
   "contestRank": 307321,
   "contestPool": 894850,
@@ -1537,7 +1537,7 @@
   "languages": [
    [
     "C++",
-    798
+    799
    ],
    [
     "Oracle",
@@ -1555,7 +1555,7 @@
   "tags": [
    [
     "Array",
-    404
+    405
    ],
    [
     "String",
@@ -1579,7 +1579,7 @@
    ],
    [
     "Depth-First Search",
-    90
+    91
    ],
    [
     "Tree",
@@ -1593,9 +1593,9 @@
   },
   "badges": 3,
   "streak": 9,
-  "activeDays": 74,
-  "yearSubmissions": 789,
-  "yearActiveDays": 74
+  "activeDays": 75,
+  "yearSubmissions": 790,
+  "yearActiveDays": 75
  },
  "cf": {
   "rating": 1371,
