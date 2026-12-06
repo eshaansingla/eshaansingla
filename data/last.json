@@ -1508,9 +1508,9 @@
   "rating": 1541,
   "top": "34.7%",
   "contests": 1,
-  "solved": 841,
+  "solved": 842,
   "easy": 293,
-  "medium": 369,
+  "medium": 370,
   "hard": 179,
   "updated": "2026-12-06",
   "totalEasy": 979,
@@ -1537,7 +1537,7 @@
   "languages": [
    [
     "C++",
-    799
+    800
    ],
    [
     "Oracle",
@@ -1555,7 +1555,7 @@
   "tags": [
    [
     "Array",
-    405
+    406
    ],
    [
     "String",
@@ -1571,7 +1571,7 @@
    ],
    [
     "Dynamic Programming",
-    128
+    129
    ],
    [
     "Sorting",
@@ -1594,7 +1594,7 @@
   "badges": 3,
   "streak": 9,
   "activeDays": 75,
-  "yearSubmissions": 790,
+  "yearSubmissions": 791,
   "yearActiveDays": 75
  },
  "cf": {
