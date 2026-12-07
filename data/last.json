@@ -1516,12 +1516,12 @@
   "easy": 294,
   "medium": 370,
   "hard": 179,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "totalEasy": 979,
   "totalMedium": 2160,
   "totalHard": 998,
   "acceptance": 77,
-  "ranking": 61452,
+  "ranking": 61482,
   "contestRank": 307321,
   "contestPool": 894850,
   "badge": null,
@@ -1606,7 +1606,7 @@
   "rank": "Pupil",
   "maxRating": 1371,
   "maxRank": "Pupil",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "contribution": 0,
   "friends": 0,
   "since": "2024-10",
@@ -1730,7 +1730,7 @@
     6
    ],
    [
-    "dp",
+    "binary search",
     5
    ]
   ],
