@@ -3,9 +3,9 @@
     "rating": 1541,
     "top": "34.7%",
     "contests": 1,
-    "solved": 860,
+    "solved": 863,
     "easy": 298,
-    "medium": 379,
+    "medium": 382,
     "hard": 183,
     "updated": "2026-12-10",
     "totalEasy": 979,
@@ -32,7 +32,7 @@
     "languages": [
       [
         "C++",
-        818
+        821
       ],
       [
         "Oracle",
@@ -50,11 +50,11 @@
     "tags": [
       [
         "Array",
-        418
+        420
       ],
       [
         "String",
-        201
+        203
       ],
       [
         "Math",
@@ -62,7 +62,7 @@
       ],
       [
         "Hash Table",
-        166
+        167
       ],
       [
         "Dynamic Programming",
@@ -70,7 +70,7 @@
       ],
       [
         "Sorting",
-        115
+        116
       ],
       [
         "Depth-First Search",
@@ -89,7 +89,7 @@
     "badges": 3,
     "streak": 11,
     "activeDays": 79,
-    "yearSubmissions": 818,
+    "yearSubmissions": 822,
     "yearActiveDays": 79
   },
   "codeforces": {
@@ -233,7 +233,7 @@
     ]
   },
   "github": {
-    "total": 5328,
+    "total": 5336,
     "repos": 26,
     "followers": 4,
     "days": [
@@ -1711,7 +1711,7 @@
       ],
       [
         "2026-12-10",
-        3
+        11
       ]
     ],
     "updated": "2026-12-10"
