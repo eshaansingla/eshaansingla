@@ -1521,9 +1521,9 @@
   ]
  },
  "lc": {
-  "rating": 1541,
-  "top": "34.7%",
-  "contests": 1,
+  "rating": 1670,
+  "top": "16.8%",
+  "contests": 2,
   "solved": 866,
   "easy": 299,
   "medium": 383,
@@ -1534,11 +1534,11 @@
   "totalHard": 999,
   "acceptance": 77.2,
   "ranking": 58255,
-  "contestRank": 307321,
-  "contestPool": 894850,
+  "contestRank": 147797,
+  "contestPool": 895773,
   "badge": null,
-  "maxRating": 1541,
-  "bestRank": 7860,
+  "maxRating": 1670,
+  "bestRank": 724,
   "history": [
    {
     "name": "Biweekly Contest 161",
@@ -1548,6 +1548,15 @@
     "of": 4,
     "rating": 1541,
     "delta": 41
+   },
+   {
+    "name": "Biweekly Contest 197",
+    "date": "2026-12-05",
+    "rank": 724,
+    "solved": 3,
+    "of": 4,
+    "rating": 1670,
+    "delta": 129
    }
   ],
   "languages": [
