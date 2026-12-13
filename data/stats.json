@@ -3,8 +3,8 @@
     "rating": 1670,
     "top": "16.8%",
     "contests": 2,
-    "solved": 878,
-    "easy": 301,
+    "solved": 879,
+    "easy": 302,
     "medium": 388,
     "hard": 189,
     "updated": "2026-12-13",
@@ -41,7 +41,7 @@
     "languages": [
       [
         "C++",
-        836
+        837
       ],
       [
         "Oracle",
@@ -83,11 +83,11 @@
       ],
       [
         "Depth-First Search",
-        96
+        97
       ],
       [
         "Tree",
-        82
+        83
       ]
     ],
     "beats": {
@@ -98,7 +98,7 @@
     "badges": 3,
     "streak": 14,
     "activeDays": 82,
-    "yearSubmissions": 840,
+    "yearSubmissions": 841,
     "yearActiveDays": 82
   },
   "codeforces": {
@@ -242,7 +242,7 @@
     ]
   },
   "github": {
-    "total": 5346,
+    "total": 5353,
     "repos": 26,
     "followers": 4,
     "days": [
@@ -1704,7 +1704,7 @@
       ],
       [
         "2026-12-13",
-        0
+        7
       ]
     ],
     "updated": "2026-12-13"
