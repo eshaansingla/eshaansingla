@@ -1508,8 +1508,8 @@
   "rating": 1670,
   "top": "16.8%",
   "contests": 2,
-  "solved": 872,
-  "easy": 300,
+  "solved": 873,
+  "easy": 301,
   "medium": 387,
   "hard": 185,
   "updated": "2026-12-13",
@@ -1546,7 +1546,7 @@
   "languages": [
    [
     "C++",
-    830
+    831
    ],
    [
     "Oracle",
@@ -1568,7 +1568,7 @@
    ],
    [
     "String",
-    208
+    209
    ],
    [
     "Math",
@@ -1601,10 +1601,10 @@
    "hard": 99.2
   },
   "badges": 3,
-  "streak": 13,
-  "activeDays": 81,
-  "yearSubmissions": 834,
-  "yearActiveDays": 81
+  "streak": 14,
+  "activeDays": 82,
+  "yearSubmissions": 835,
+  "yearActiveDays": 82
  },
  "cf": {
   "rating": 1371,
