@@ -3,11 +3,11 @@
     "rating": 1670,
     "top": "16.8%",
     "contests": 2,
-    "solved": 888,
+    "solved": 889,
     "easy": 304,
-    "medium": 392,
+    "medium": 393,
     "hard": 192,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "totalEasy": 980,
     "totalMedium": 2162,
     "totalHard": 1001,
@@ -41,7 +41,7 @@
     "languages": [
       [
         "C++",
-        846
+        847
       ],
       [
         "Oracle",
@@ -59,7 +59,7 @@
     "tags": [
       [
         "Array",
-        432
+        433
       ],
       [
         "String",
@@ -96,10 +96,10 @@
       "hard": 99.3
     },
     "badges": 3,
-    "streak": 17,
-    "activeDays": 85,
-    "yearSubmissions": 850,
-    "yearActiveDays": 85
+    "streak": 18,
+    "activeDays": 86,
+    "yearSubmissions": 851,
+    "yearActiveDays": 86
   },
   "codeforces": {
     "rating": 1371,
