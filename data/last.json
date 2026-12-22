@@ -1516,14 +1516,14 @@
   "rating": 1670,
   "top": "16.8%",
   "contests": 2,
-  "solved": 900,
-  "easy": 306,
+  "solved": 901,
+  "easy": 307,
   "medium": 398,
   "hard": 196,
   "updated": "2026-12-22",
   "totalEasy": 982,
   "totalMedium": 2166,
-  "totalHard": 1003,
+  "totalHard": 1004,
   "acceptance": 77.4,
   "ranking": 51157,
   "contestRank": 147973,
@@ -1554,7 +1554,7 @@
   "languages": [
    [
     "C++",
-    858
+    859
    ],
    [
     "Oracle",
@@ -1576,7 +1576,7 @@
    ],
    [
     "String",
-    219
+    220
    ],
    [
     "Math",
@@ -1584,7 +1584,7 @@
    ],
    [
     "Hash Table",
-    174
+    175
    ],
    [
     "Dynamic Programming",
@@ -1592,7 +1592,7 @@
    ],
    [
     "Sorting",
-    120
+    121
    ],
    [
     "Depth-First Search",
@@ -1610,9 +1610,9 @@
   },
   "badges": 3,
   "streak": 19,
-  "activeDays": 89,
-  "yearSubmissions": 859,
-  "yearActiveDays": 88
+  "activeDays": 90,
+  "yearSubmissions": 860,
+  "yearActiveDays": 89
  },
  "cf": {
   "rating": 1371,
