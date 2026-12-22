@@ -1505,6 +1505,10 @@
    [
     "2026-12-21",
     0
+   ],
+   [
+    "2026-12-22",
+    0
    ]
   ]
  },
@@ -1516,7 +1520,7 @@
   "easy": 306,
   "medium": 398,
   "hard": 196,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "totalEasy": 982,
   "totalMedium": 2166,
   "totalHard": 1003,
@@ -1607,8 +1611,8 @@
   "badges": 3,
   "streak": 19,
   "activeDays": 89,
-  "yearSubmissions": 862,
-  "yearActiveDays": 89
+  "yearSubmissions": 859,
+  "yearActiveDays": 88
  },
  "cf": {
   "rating": 1371,
