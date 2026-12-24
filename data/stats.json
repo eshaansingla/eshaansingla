@@ -106,7 +106,7 @@
     "rank": "Pupil",
     "maxRating": 1371,
     "maxRank": "Pupil",
-    "updated": "2026-12-07",
+    "updated": "2026-12-24",
     "contribution": 0,
     "friends": 0,
     "since": "2024-10",
@@ -171,8 +171,8 @@
         "delta": 49
       }
     ],
-    "solved": 61,
-    "submissions": 120,
+    "solved": 63,
+    "submissions": 122,
     "byRating": [
       [
         800,
@@ -237,12 +237,12 @@
     "languages": [
       [
         "C++",
-        61
+        63
       ]
     ]
   },
   "github": {
-    "total": 5225,
+    "total": 5228,
     "repos": 26,
     "followers": 4,
     "days": [
@@ -1720,7 +1720,7 @@
       ],
       [
         "2026-12-24",
-        4
+        7
       ]
     ],
     "updated": "2026-12-24"
