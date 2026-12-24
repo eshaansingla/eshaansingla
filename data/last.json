@@ -1724,15 +1724,15 @@
   "tags": [
    [
     "implementation",
-    32
+    35
    ],
    [
     "math",
-    27
+    28
    ],
    [
     "greedy",
-    19
+    22
    ],
    [
     "strings",
@@ -1744,7 +1744,7 @@
    ],
    [
     "sortings",
-    7
+    9
    ],
    [
     "constructive algorithms",
