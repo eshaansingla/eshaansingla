@@ -1534,8 +1534,8 @@
   "totalHard": 1004,
   "acceptance": 77.4,
   "ranking": 50401,
-  "contestRank": 147973,
-  "contestPool": 896435,
+  "contestRank": 148486,
+  "contestPool": 897632,
   "badge": null,
   "maxRating": 1670,
   "bestRank": 724,
@@ -1692,8 +1692,8 @@
     "delta": 49
    }
   ],
-  "solved": 63,
-  "submissions": 122,
+  "solved": 65,
+  "submissions": 124,
   "byRating": [
    [
     800,
@@ -1758,7 +1758,7 @@
   "languages": [
    [
     "C++",
-    63
+    65
    ]
   ]
  }
