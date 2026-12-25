@@ -1696,7 +1696,7 @@
     "delta": 49
    }
   ],
-  "solved": 66,
+  "solved": 65,
   "submissions": 125,
   "byRating": [
    [
@@ -1736,7 +1736,7 @@
    ],
    [
     "greedy",
-    23
+    22
    ],
    [
     "brute force",
@@ -1748,7 +1748,7 @@
    ],
    [
     "sortings",
-    9
+    8
    ],
    [
     "constructive algorithms",
@@ -1762,7 +1762,7 @@
   "languages": [
    [
     "C++",
-    66
+    65
    ]
   ]
  }
