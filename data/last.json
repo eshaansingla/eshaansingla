@@ -1631,7 +1631,7 @@
   "rank": "Pupil",
   "maxRating": 1371,
   "maxRank": "Pupil",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "contribution": 0,
   "friends": 0,
   "since": "2024-10",
@@ -1736,11 +1736,11 @@
    ],
    [
     "greedy",
-    22
+    23
    ],
    [
     "brute force",
-    14
+    15
    ],
    [
     "strings",
