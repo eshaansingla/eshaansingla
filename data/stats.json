@@ -102,16 +102,16 @@
     "yearActiveDays": 92
   },
   "codeforces": {
-    "rating": 1371,
-    "rank": "Pupil",
-    "maxRating": 1371,
-    "maxRank": "Pupil",
+    "rating": 1414,
+    "rank": "Specialist",
+    "maxRating": 1414,
+    "maxRank": "Specialist",
     "updated": "2026-12-25",
     "contribution": 0,
     "friends": 0,
     "since": "2024-10",
-    "contests": 8,
-    "bestRank": 1486,
+    "contests": 9,
+    "bestRank": 1452,
     "bestGain": 445,
     "history": [
       {
@@ -169,6 +169,13 @@
         "rank": 1726,
         "rating": 1371,
         "delta": 49
+      },
+      {
+        "name": "Codeforces Round 1143 (Div. 3)",
+        "date": "2026-12-24",
+        "rank": 1452,
+        "rating": 1414,
+        "delta": 43
       }
     ],
     "solved": 66,
