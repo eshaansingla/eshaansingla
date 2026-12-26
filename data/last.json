@@ -1631,15 +1631,15 @@
   "yearActiveDays": 92
  },
  "cf": {
-  "rating": 1414,
+  "rating": 1424,
   "rank": "Specialist",
-  "maxRating": 1414,
+  "maxRating": 1424,
   "maxRank": "Specialist",
   "updated": "2026-12-26",
   "contribution": 0,
   "friends": 0,
   "since": "2024-10",
-  "contests": 9,
+  "contests": 10,
   "bestRank": 1452,
   "bestGain": 445,
   "history": [
@@ -1705,6 +1705,13 @@
     "rank": 1452,
     "rating": 1414,
     "delta": 43
+   },
+   {
+    "name": "Codeforces Round 1144 (Div. 2)",
+    "date": "2026-12-26",
+    "rank": 2459,
+    "rating": 1424,
+    "delta": 10
    }
   ],
   "solved": 69,
