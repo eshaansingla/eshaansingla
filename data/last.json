@@ -1626,7 +1626,7 @@
   },
   "badges": 3,
   "streak": 19,
-  "activeDays": 93,
+  "activeDays": 92,
   "yearSubmissions": 883,
   "yearActiveDays": 92
  },
@@ -1707,8 +1707,8 @@
     "delta": 43
    }
   ],
-  "solved": 68,
-  "submissions": 127,
+  "solved": 69,
+  "submissions": 128,
   "byRating": [
    [
     800,
@@ -1773,7 +1773,7 @@
   "languages": [
    [
     "C++",
-    68
+    69
    ]
   ]
  }
