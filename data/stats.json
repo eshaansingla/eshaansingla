@@ -210,19 +210,19 @@
     "tags": [
       [
         "implementation",
-        35
+        37
       ],
       [
         "math",
-        29
+        30
       ],
       [
         "greedy",
-        23
+        24
       ],
       [
         "brute force",
-        15
+        16
       ],
       [
         "strings",
@@ -238,7 +238,7 @@
       ],
       [
         "binary search",
-        5
+        6
       ]
     ],
     "languages": [
