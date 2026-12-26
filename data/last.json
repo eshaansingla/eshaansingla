@@ -1707,8 +1707,8 @@
     "delta": 43
    }
   ],
-  "solved": 67,
-  "submissions": 126,
+  "solved": 68,
+  "submissions": 127,
   "byRating": [
    [
     800,
@@ -1773,7 +1773,7 @@
   "languages": [
    [
     "C++",
-    67
+    68
    ]
   ]
  }
