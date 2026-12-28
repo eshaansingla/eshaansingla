@@ -3,15 +3,15 @@
     "rating": 1670,
     "top": "16.8%",
     "contests": 2,
-    "solved": 932,
+    "solved": 943,
     "easy": 312,
-    "medium": 419,
-    "hard": 201,
+    "medium": 428,
+    "hard": 203,
     "updated": "2026-12-28",
     "totalEasy": 983,
     "totalMedium": 2168,
     "totalHard": 1005,
-    "acceptance": 77.5,
+    "acceptance": 77.6,
     "ranking": 46411,
     "contestRank": 148486,
     "contestPool": 897632,
@@ -41,7 +41,7 @@
     "languages": [
       [
         "C++",
-        890
+        901
       ],
       [
         "Oracle",
@@ -59,46 +59,46 @@
     "tags": [
       [
         "Array",
-        454
+        461
       ],
       [
         "String",
-        231
-      ],
-      [
-        "Math",
-        184
+        234
       ],
       [
         "Hash Table",
-        183
+        188
+      ],
+      [
+        "Math",
+        187
       ],
       [
         "Dynamic Programming",
-        146
+        147
       ],
       [
         "Sorting",
-        126
+        128
       ],
       [
         "Depth-First Search",
-        105
+        107
       ],
       [
         "Tree",
-        88
+        90
       ]
     ],
     "beats": {
       "easy": 99.3,
-      "medium": 98.5,
+      "medium": 98.6,
       "hard": 99.4
     },
     "badges": 3,
     "streak": 19,
-    "activeDays": 94,
-    "yearSubmissions": 895,
+    "activeDays": 93,
+    "yearSubmissions": 907,
     "yearActiveDays": 93
   },
   "codeforces": {
@@ -106,7 +106,7 @@
     "rank": "Specialist",
     "maxRating": 1424,
     "maxRank": "Specialist",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "contribution": 0,
     "friends": 0,
     "since": "2024-10",
@@ -190,7 +190,7 @@
     "byRating": [
       [
         800,
-        39
+        41
       ],
       [
         900,
@@ -198,11 +198,15 @@
       ],
       [
         1000,
-        5
+        6
       ],
       [
         1100,
         3
+      ],
+      [
+        1200,
+        1
       ],
       [
         1300,
@@ -256,7 +260,7 @@
     ]
   },
   "github": {
-    "total": 5124,
+    "total": 5132,
     "repos": 26,
     "followers": 4,
     "days": [
@@ -1722,7 +1726,7 @@
       ],
       [
         "2026-12-28",
-        12
+        20
       ]
     ],
     "updated": "2026-12-28"
