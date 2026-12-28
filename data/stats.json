@@ -7,7 +7,7 @@
     "easy": 311,
     "medium": 409,
     "hard": 200,
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "totalEasy": 983,
     "totalMedium": 2168,
     "totalHard": 1005,
@@ -98,8 +98,8 @@
     "badges": 3,
     "streak": 19,
     "activeDays": 93,
-    "yearSubmissions": 884,
-    "yearActiveDays": 93
+    "yearSubmissions": 883,
+    "yearActiveDays": 92
   },
   "codeforces": {
     "rating": 1424,
@@ -256,7 +256,7 @@
     ]
   },
   "github": {
-    "total": 5235,
+    "total": 5112,
     "repos": 26,
     "followers": 4,
     "days": [
@@ -1719,8 +1719,12 @@
       [
         "2026-12-27",
         0
+      ],
+      [
+        "2026-12-28",
+        0
       ]
     ],
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   }
 }
