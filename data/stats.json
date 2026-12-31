@@ -7,7 +7,7 @@
     "easy": 313,
     "medium": 434,
     "hard": 204,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "totalEasy": 983,
     "totalMedium": 2168,
     "totalHard": 1006,
@@ -95,11 +95,11 @@
       "medium": 98.7,
       "hard": 99.4
     },
-    "badges": 3,
+    "badges": 4,
     "streak": 19,
-    "activeDays": 95,
-    "yearSubmissions": 917,
-    "yearActiveDays": 95
+    "activeDays": 96,
+    "yearSubmissions": 918,
+    "yearActiveDays": 96
   },
   "codeforces": {
     "rating": 1424,
