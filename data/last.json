@@ -1627,7 +1627,7 @@
   "rank": "Specialist",
   "maxRating": 1424,
   "maxRank": "Specialist",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "contribution": 0,
   "friends": 0,
   "since": "2024-10",
@@ -1746,7 +1746,7 @@
    ],
    [
     "math",
-    30
+    31
    ],
    [
     "greedy",
